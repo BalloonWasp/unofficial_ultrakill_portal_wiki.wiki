@@ -74,11 +74,14 @@ Only applying to the player, if they go through `exit` below this minimum speed,
 ### `MaxRecursions`
 (requires clarification)
 ### `OverrideSkyboxEnter`
-When looking into the `entry` side of the Portal, this skybox will be used. When going through `entry`, the skybox will change to this.
+When looking into the `entry` side of the Portal, this skybox will be used. Upon going through, the skybox will change to this. If `OverrideSkyboxExit` is in use, it will use that when going back through
 ### `OverrideSkyboxExit`
-When looking into the `exit` side of the Portal, this skybox will be used. When going through `exit`, the skybox will change to this.
+When looking into the `exit` side of the Portal, this skybox will be used. Upon going through, the skybox will change to this. If `OverrideSkyboxEnter` is in use, it will use that when going back through
 ### `EnableOverrideFog`
 Allows fog through either side of the Portal to be overridden, dictated by `UseFogEnter` & `UseFogExit`
 ### `UseFogEnter`
+The following `FogColor`, `FogStart`, and `FogEnd` will be used when looking into the `entry` side of the Portal. Upon going through, the fog will change to this. If `UseFogExit` is in use, going back through `exit` will use that.
+### `UseFogExit`
+The following `FogColor`, `FogStart`, and `FogEnd` will be used when looking into the `exit` side of the Portal. Upon going through, the fog will change to this. If `UseFogEntry` is in use, going back through `entry` will use that.
 
 

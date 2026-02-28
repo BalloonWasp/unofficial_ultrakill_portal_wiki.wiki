@@ -1,7 +1,7 @@
 ### [[Home]]
 
 # Basics
-- [[Basic Usage]]
+- [[Basic Portal Usage]]
 - [[Mirrors]]
 - [[Audio Through Portals]]
 

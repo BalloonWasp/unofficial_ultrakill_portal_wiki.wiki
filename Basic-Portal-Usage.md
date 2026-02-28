@@ -2,6 +2,8 @@ In basic usage, 1 Portal requires 2 objects: an `entry` and an `exit` object. Th
 
 The `Shape` is the size of the portal, and can only be a `PlaneShape`. You can set the width & height of it here, noting that both sides of the Portal uses this size.
 
+For positioning and rotating your `entry` & `exit` objects, their local -Z direction (opposite the blue arrow) is the direction the Portal's face will be rendered at. In a sense, the blue arrow is the direction the player will be entering from.
+
 Due to the default variables of the Portal not being exported correctly, there's a little bit more setup.
 * `RenderSettings` should be set to `Everything`, allowing both sides of the Portal to render.
 * `EntryTravelFlags` & `ExitTravelFlags` should also be set to `Everything`, though you can set either of these to `None` to have a one-way Portal.

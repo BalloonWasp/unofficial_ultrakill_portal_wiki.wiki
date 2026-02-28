@@ -1,3 +1,6 @@
+Refer to [[Basic Portal Usage]] and [[Mirrors]] for how-tos
+
+# Portal
 
 ## Shape
 ### `Shape`
@@ -62,4 +65,13 @@ Allows audio to be heard through a Portal (see [[Audio Through Portals]])
 (requires clarification)
 ### `SupportInfiniteRecursions`
 (requires clarification)
+### `UpdateLimboSkybox`
+???
+### `MinimumEntrySideSpeed`
+Only applying to the player, if they go through `entry` below this minimum speed, it forces them up to this speed (0 ignores it)
+### `MaximumExitSideSpeed`
+Only applying to the player, if they go through `exit` below this minimum speed, it forces them up to this speed (0 ignores it)
+### `MaxRecursions`
+(requires clarification)
+
 

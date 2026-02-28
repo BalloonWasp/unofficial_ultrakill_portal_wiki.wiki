@@ -13,12 +13,16 @@ The Portal's entry object
 ???
 ### `ForceOrthogonalGravityOnEnter`
 ???
+### `EnterGravityVolume`
+??? (doesn't seem to work intuitively)
 ### `Exit`
 The Portal's exit object
 ### `UsePercievedGravityOnExit`
 ???
 ### `ForceOrthogonalGravityOnExit`
 ???
+### `ExitGravityVolume`
+??? (doesn't seem to work intuitively)
 ### `DisableRange`
 The maximum range the Portal will render at (0 is infinite)
 

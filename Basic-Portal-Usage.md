@@ -8,6 +8,7 @@ Due to the default variables of the Portal not being exported correctly, there's
 * `RenderSettings` should be set to `Everything`, allowing both sides of the Portal to render.
 * `EntryTravelFlags` & `ExitTravelFlags` should also be set to `Everything`, though you can set either of these to `None` to have a one-way Portal.
 
+It is highly recommended to have no collision geometry behind the Portal, or at least have around 5 units of clearance. Not doing so may have issues of the player smacking into it and losing momentum while going through, alongside some projectiles hitting it.
 
 
 

@@ -54,7 +54,7 @@ Omits `exit` and treats the `entry` side as a mirror (see [[Mirrors]])
 ### `AppearsInRecursions`
 (requires clarification)
 ### `CanSeeItself`
-(requires clarification)
+When false, if `entry` or `exit` can see the other side, it does not render that side. When true, it then allows for recursion.
 ### `CanSeePortalLayer`
 Allows the Portal to see objects on the Portal layer (third-person V1 is always built-in)
 ### `AllowCameraTraversals`
@@ -73,5 +73,12 @@ Only applying to the player, if they go through `entry` below this minimum speed
 Only applying to the player, if they go through `exit` below this minimum speed, it forces them up to this speed (0 ignores it)
 ### `MaxRecursions`
 (requires clarification)
+### `OverrideSkyboxEnter`
+When looking into the `entry` side of the Portal, this skybox will be used. When going through `entry`, the skybox will change to this.
+### `OverrideSkyboxExit`
+When looking into the `exit` side of the Portal, this skybox will be used. When going through `exit`, the skybox will change to this.
+### `EnableOverrideFog`
+Allows fog through either side of the Portal to be overridden, dictated by `UseFogEnter` & `UseFogExit`
+### `UseFogEnter`
 
 

@@ -38,9 +38,9 @@ A set of flags of what can go through the `exit` side of the Portal
 ### `OverrideLinkOffset`
 Allows `EnterOffset` and `ExitOffset` to override the default link offset of 1.5
 ### `EnterOffset`
-The distance a given enemy has to travel from the `entry` side of the portal to be able to move freely
+The distance a given enemy has to travel from the `entry` side of the portal to be able to move freely. Requires `OverrideLinkOffset` to be true
 ### `ExitOffset`
-The distance a given enemy has to travel from the `exit` side of the portal to be able to move freely
+The distance a given enemy has to travel from the `exit` side of the portal to be able to move freely. Requires `OverrideLinkOffset` to be true
 ### `AdditionalSampleThreshold`
 ???
 ### `IsMultiPanel`

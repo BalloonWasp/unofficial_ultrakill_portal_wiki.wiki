@@ -3,6 +3,6 @@
 # Basics
 - [[Basic Usage]]
 - [[Mirrors]]
-- [Audio Through Portals]
+- [[Audio Through Portals]]
 
 # Documentation

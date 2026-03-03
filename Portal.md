@@ -10,17 +10,17 @@ Only able to be a `PlaneShape`
 ### `Entry`
 The Portal's entry object
 ### `UsePercievedGravityOnEnter`
-???
+Upon going through `entry`, the gravity is set to the orientation of which you go through at
 ### `ForceOrthogonalGravityOnEnter`
-???
+Upon going through `entry`, the gravity is corrected to the nearest 90 degree increment
 ### `EnterGravityVolume`
 ??? (doesn't seem to work intuitively)
 ### `Exit`
 The Portal's exit object
 ### `UsePercievedGravityOnExit`
-???
+Upon going through `exit`, the gravity is set to the orientation of which you go through at
 ### `ForceOrthogonalGravityOnExit`
-???
+Upon going through `exit`, the gravity is corrected to the nearest 90 degree increment
 ### `ExitGravityVolume`
 ??? (doesn't seem to work intuitively)
 ### `DisableRange`

@@ -60,7 +60,7 @@ Omits `exit` and treats the `entry` side as a mirror (see [[Mirrors]])
 ### `CanSeeItself`
 When false, if `entry` or `exit` can see the other side, it does not render that side. When true, it then allows for recursion
 ### `CanSeePortalLayer`
-Allows the Portal to see objects on the Portal layer (third-person V1 is always built-in)
+Allows the Portal to see objects on the Portal layer (third-person V1 is always built-in). If you wish to have objects appear only in the Portal mirror, assign them to the Portal layer. For enemies, tick on the `Mirror Only` bool
 ### `AllowCameraTraversals`
 ???
 ### `CanHearAudio`
